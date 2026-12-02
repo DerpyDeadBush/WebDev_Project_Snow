@@ -35,3 +35,17 @@ document.querySelectorAll(".image-gallery").forEach(gallery => {
         }
     }, { passive: false });
 });
+
+// Validate user input
+function validateForm() {
+ event.preventDefault();   // Stop page reload
+  let UsrName = document.forms["inquiry"]["uname"].value;
+
+  if (UsrName === "") {
+    alert("Name must be filled out");
+    return;
+  }
+  
+
+  console.log(x);
+}
