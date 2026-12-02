@@ -343,6 +343,15 @@ Booking Page
     color: #f5f0e8;
     transition: 0.3s ease;
 }
+
+.contact input{
+    width: 75%
+}
+
+.contact textarea{
+    width: 100%;
+}
+
 .contact-container {
     flex: 1;
     display: flex;
@@ -350,11 +359,6 @@ Booking Page
     justify-content: center;
     align-items: center;
     width: 100%;
-}
-
-.contact:hover {
-    transform: translateX(6px);
-    background-color: #263d48;
 }
 
 /*Contact section spacing*/
