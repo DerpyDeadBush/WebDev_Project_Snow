@@ -40,12 +40,14 @@ document.querySelectorAll(".image-gallery").forEach(gallery => {
 function validateForm() {
  event.preventDefault();   // Stop page reload
   let UsrName = document.forms["inquiry"]["uname"].value;
-
+  let UsrPhone = document.forms["inquiry"]["utel"].value;
+  var regx = /^[6-9]\d{9}$/ ;
+  
   if (UsrName === "") {
     alert("Name must be filled out");
     return;
   }
-  
-
-  console.log(x);
+  if (!(regx.test(UsrPhone))){
+    alert("Invalid phone number")
+  }
 }
